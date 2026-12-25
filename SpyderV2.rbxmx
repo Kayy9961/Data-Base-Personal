@@ -1,0 +1,6448 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+<Meta name="ExplicitAutoJoints">true</Meta>
+<External>null</External>
+<External>nil</External>
+<Item class="Model" referent="RBX1">
+<Properties>
+<token name="ModelStreamingMode">1</token>
+<string name="Name">ThirdFloor</string>
+<Ref name="PrimaryPart">RBX2</Ref>
+</Properties>
+<Item class="Part" referent="RBX3">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-476.752502441406</X>
+<Y>10.398868560791</Y>
+<Z>7.107185363770</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<string name="Name">PlotSign</string>
+<Vector3 name="Size">
+<X>0.999450683594</X>
+<Y>4.999879837036</Y>
+<Z>32.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+<Item class="Model" referent="RBX4">
+<Properties>
+<string name="Name">Sign</string>
+</Properties>
+<Item class="Part" referent="RBX5">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-476.752502441406</X>
+<Y>7.398868560791</Y>
+<Z>7.107185363770</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<Vector3 name="Size">
+<X>0.999450683594</X>
+<Y>0.999879837036</Y>
+<Z>32.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX6">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-476.752502441406</X>
+<Y>10.398807525635</Y>
+<Z>23.607063293457</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<Vector3 name="Size">
+<X>0.999450683594</X>
+<Y>6.999760627747</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX7">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-476.752502441406</X>
+<Y>13.398746490479</Y>
+<Z>7.107185363770</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<Vector3 name="Size">
+<X>0.999450683594</X>
+<Y>0.999879837036</Y>
+<Z>32.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX8">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-476.752502441406</X>
+<Y>10.398807525635</Y>
+<Z>-9.392814636230</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<Vector3 name="Size">
+<X>0.999450683594</X>
+<Y>6.999760627747</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="Part" referent="RBX2">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-502.252014160156</X>
+<Y>-9.506862640381</Y>
+<Z>6.607002258301</Z>
+<R00>0.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-1.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<bool name="CanQuery">false</bool>
+<bool name="CanTouch">false</bool>
+<bool name="Massless">true</bool>
+<string name="Name">Root</string>
+<CoordinateFrame name="PivotOffset">
+<X>0.000000000000</X>
+<Y>-0.500000000000</Y>
+<Z>0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Vector3 name="Size">
+<X>4.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+<float name="Transparency">1.000000000000</float>
+</Properties>
+</Item>
+<Item class="Folder" referent="RBX9">
+<Properties>
+<string name="Name">Decorations</string>
+</Properties>
+<Item class="Part" referent="RBX10">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-479.251525878906</X>
+<Y>25.898899078369</Y>
+<Z>6.607124328613</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>4.000000000000</X>
+<Y>52.999996185303</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX11">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-479.251525878906</X>
+<Y>8.898929595947</Y>
+<Z>4.607124328613</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>4.000000000000</X>
+<Y>48.999996185303</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX12">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>42.898914337158</Y>
+<Z>6.607124328613</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>53.000000000000</X>
+<Y>52.999996185303</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX13">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-505.751525878906</X>
+<Y>8.898929595947</Y>
+<Z>-17.892875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>49.000000000000</X>
+<Y>3.999996423721</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX14">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>25.898899078369</Y>
+<Z>-7.392875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>45.000000000000</X>
+<Y>16.999996185303</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX15">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-496.751525878906</X>
+<Y>25.898899078369</Y>
+<Z>6.607124328613</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>31.000000000000</X>
+<Y>10.999996185303</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX16">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-505.751525878906</X>
+<Y>25.898899078369</Y>
+<Z>-17.892875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>49.000000000000</X>
+<Y>3.999996185303</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX17">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-523.751525878906</X>
+<Y>25.898899078369</Y>
+<Z>6.607124328613</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>5.000000000000</X>
+<Y>10.999996185303</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX18">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-528.251525878906</X>
+<Y>8.898929595947</Y>
+<Z>6.607124328613</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>4.000000000000</X>
+<Y>44.999996185303</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX19">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>25.898899078369</Y>
+<Z>20.607124328613</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>45.000000000000</X>
+<Y>16.999996185303</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX20">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-495.251525878906</X>
+<Y>-5.101070404053</Y>
+<Z>-24.892875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>6.000000000000</X>
+<Y>10.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX21">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>8.898929595947</Y>
+<Z>6.607124328613</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>45.000000000000</X>
+<Y>44.999996185303</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX22">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-521.751525878906</X>
+<Y>8.898929595947</Y>
+<Z>-24.892906188965</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>17.000000000000</X>
+<Y>10.000026702881</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX23">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-501.251525878906</X>
+<Y>-1.101070404053</Y>
+<Z>-24.892875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>6.000000000000</X>
+<Y>10.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Model" referent="RBX24">
+<Properties>
+<string name="Name">Side 2</string>
+</Properties>
+<Item class="Part" referent="RBX25">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-527.751037597656</X>
+<Y>17.398929595947</Y>
+<Z>30.607185363770</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.501960813999</R>
+<G>0.513725519180</G>
+<B>0.580392181873</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>3.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>15.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX26">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-479.752014160156</X>
+<Y>17.398929595947</Y>
+<Z>30.607063293457</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.501960813999</R>
+<G>0.513725519180</G>
+<B>0.580392181873</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>3.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>15.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX27">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-479.752014160156</X>
+<Y>-1.101070404053</Y>
+<Z>30.607063293457</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.501960813999</R>
+<G>0.513725519180</G>
+<B>0.580392181873</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>3.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>18.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX28">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-527.751037597656</X>
+<Y>34.398929595947</Y>
+<Z>30.607185363770</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.501960813999</R>
+<G>0.513725519180</G>
+<B>0.580392181873</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>3.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>15.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX29">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-479.752014160156</X>
+<Y>34.398929595947</Y>
+<Z>30.607063293457</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.501960813999</R>
+<G>0.513725519180</G>
+<B>0.580392181873</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>3.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>15.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX30">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-527.751037597656</X>
+<Y>-1.101070404053</Y>
+<Z>30.607185363770</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.501960813999</R>
+<G>0.513725519180</G>
+<B>0.580392181873</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>3.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>18.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Folder" referent="RBX31">
+<Properties>
+</Properties>
+<Item class="Model" referent="RBX32">
+<Properties>
+<string name="Name">Side 2</string>
+</Properties>
+<Item class="Part" referent="RBX33">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>0.398929595947</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.105882354081</R>
+<G>0.164705887437</G>
+<B>0.207843139768</B>
+</Color3>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>37.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+<float name="Transparency">0.600000023842</float>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX34">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>6.898929595947</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX35">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>17.398929595947</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.105882354081</R>
+<G>0.164705887437</G>
+<B>0.207843139768</B>
+</Color3>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>37.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+<float name="Transparency">0.600000023842</float>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX36">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>23.898929595947</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX37">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-484.752014160156</X>
+<Y>0.398929595947</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX38">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-484.752014160156</X>
+<Y>17.398929595947</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX39">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-482.752014160156</X>
+<Y>0.398929595947</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX40">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-482.752014160156</X>
+<Y>34.398929595947</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX41">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>29.398929595947</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX42">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-482.752014160156</X>
+<Y>17.398929595947</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX43">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>27.898929595947</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX44">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>40.898929595947</Y>
+<Z>-16.392784118652</Z>
+<R00>0.000000000000</R00>
+<R01>1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>-1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX45">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>-4.601070404053</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX46">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>5.398929595947</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX47">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>22.398914337158</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX48">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>40.898929595947</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX49">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-522.751525878906</X>
+<Y>34.398929595947</Y>
+<Z>29.607185363770</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX50">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>34.398929595947</Y>
+<Z>-16.392784118652</Z>
+<R00>0.000000000000</R00>
+<R01>1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>-1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.105882354081</R>
+<G>0.164705887437</G>
+<B>0.207843139768</B>
+</Color3>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>37.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+<float name="Transparency">0.600000023842</float>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX51">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-482.752014160156</X>
+<Y>34.398929595947</Y>
+<Z>-16.392906188965</Z>
+<R00>0.000000000000</R00>
+<R01>1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>-1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX52">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-524.751525878906</X>
+<Y>0.398929595947</Y>
+<Z>29.607185363770</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX53">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-522.751525878906</X>
+<Y>0.398929595947</Y>
+<Z>29.607185363770</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX54">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>39.398914337158</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX55">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-524.751525878906</X>
+<Y>17.398929595947</Y>
+<Z>29.607185363770</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX56">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-522.751525878906</X>
+<Y>34.398929595947</Y>
+<Z>-16.392814636230</Z>
+<R00>0.000000000000</R00>
+<R01>1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>-1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX57">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>-8.601070404053</Y>
+<Z>30.107063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<bool name="CastShadow">false</bool>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>2.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>3.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX58">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>29.398929595947</Y>
+<Z>-16.392784118652</Z>
+<R00>0.000000000000</R00>
+<R01>1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>-1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX59">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-484.752014160156</X>
+<Y>34.398929595947</Y>
+<Z>-16.392906188965</Z>
+<R00>0.000000000000</R00>
+<R01>1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>-1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX60">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>27.898929595947</Y>
+<Z>-16.392784118652</Z>
+<R00>0.000000000000</R00>
+<R01>1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>-1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX61">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-524.751525878906</X>
+<Y>34.398929595947</Y>
+<Z>29.607185363770</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX62">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>12.398929595947</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX63">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>34.398929595947</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.105882354081</R>
+<G>0.164705887437</G>
+<B>0.207843139768</B>
+</Color3>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>37.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+<float name="Transparency">0.600000023842</float>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX64">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-524.751525878906</X>
+<Y>34.398929595947</Y>
+<Z>-16.392753601074</Z>
+<R00>0.000000000000</R00>
+<R01>1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>-1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX65">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>-6.101070404053</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX66">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>10.898929595947</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX67">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>39.398914337158</Y>
+<Z>-16.392784118652</Z>
+<R00>0.000000000000</R00>
+<R01>1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>-1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX68">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-522.751525878906</X>
+<Y>17.398929595947</Y>
+<Z>29.607185363770</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX69">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-484.752014160156</X>
+<Y>34.398929595947</Y>
+<Z>29.607063293457</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+</Item>
+</Item>
+</Item>
+<Item class="Model" referent="RBX70">
+<Properties>
+</Properties>
+<Item class="Part" referent="RBX71">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.251525878906</X>
+<Y>-9.101070404053</Y>
+<Z>0.607124328613</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<bool name="CastShadow">false</bool>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>49.999992370605</X>
+<Y>1.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX72">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.252014160156</X>
+<Y>-9.101070404053</Y>
+<Z>-7.892875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<bool name="CastShadow">false</bool>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>2.000000000000</X>
+<Y>16.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX73">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-477.252014160156</X>
+<Y>-9.601070404053</Y>
+<Z>12.607124328613</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<bool name="CastShadow">false</bool>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.999988555908</X>
+<Y>1.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX74">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-502.252014160156</X>
+<Y>-9.101070404053</Y>
+<Z>6.607002258301</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<bool name="CastShadow">false</bool>
+<Color3 name="Color">
+<R>0.768627464771</R>
+<G>0.156862750649</G>
+<B>0.109803922474</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>48.000000000000</X>
+<Y>11.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX75">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-477.252014160156</X>
+<Y>-9.601070404053</Y>
+<Z>0.607124328613</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<bool name="CastShadow">false</bool>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.999988555908</X>
+<Y>1.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX76">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.252014160156</X>
+<Y>-9.101070404053</Y>
+<Z>21.107063293457</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<bool name="CastShadow">false</bool>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>2.000000000000</X>
+<Y>16.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX77">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-478.752014160156</X>
+<Y>-9.601070404053</Y>
+<Z>6.607124328613</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<bool name="CastShadow">false</bool>
+<Color3 name="Color">
+<R>0.768627464771</R>
+<G>0.156862750649</G>
+<B>0.109803922474</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>5.000000000000</X>
+<Y>11.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX78">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>-9.101070404053</Y>
+<Z>21.107185363770</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<bool name="CastShadow">false</bool>
+<Color3 name="Color">
+<R>0.815686285496</R>
+<G>0.784313738346</G>
+<B>0.807843148708</B>
+</Color3>
+<Vector3 name="Size">
+<X>45.000000000000</X>
+<Y>2.000000000000</Y>
+<Z>16.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX79">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>-9.101070404053</Y>
+<Z>-7.892875671387</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<bool name="CastShadow">false</bool>
+<Color3 name="Color">
+<R>0.815686285496</R>
+<G>0.784313738346</G>
+<B>0.807843148708</B>
+</Color3>
+<Vector3 name="Size">
+<X>45.000000000000</X>
+<Y>2.000000000000</Y>
+<Z>16.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX80">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.251525878906</X>
+<Y>-9.101070404053</Y>
+<Z>12.607124328613</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<bool name="CastShadow">false</bool>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>49.999992370605</X>
+<Y>1.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+</Item>
+<Item class="Part" referent="RBX81">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-498.251525878906</X>
+<Y>-3.101070404053</Y>
+<Z>-24.892875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>6.000000000000</X>
+<Y>10.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX82">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-510.251525878906</X>
+<Y>4.898929595947</Y>
+<Z>-24.892875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>6.000000000000</X>
+<Y>10.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX83">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-492.251525878906</X>
+<Y>-7.101070404053</Y>
+<Z>-24.892875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>6.000000000000</X>
+<Y>10.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Model" referent="RBX84">
+<Properties>
+</Properties>
+<Item class="Part" referent="RBX85">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-512.252014160156</X>
+<Y>6.648929595947</Y>
+<Z>-2.892875671387</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<token name="Material">288</token>
+<Vector3 name="Size">
+<X>2.000000000000</X>
+<Y>0.500000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+<Item class="Beam" referent="RBX86">
+<Properties>
+<Ref name="Attachment0">RBX87</Ref>
+<Ref name="Attachment1">RBX88</Ref>
+<bool name="FaceCamera">true</bool>
+<float name="LightEmission">1.000000000000</float>
+<float name="LightInfluence">1.000000000000</float>
+<Content name="Texture"><url>rbxassetid://83383970487441</url></Content>
+<float name="TextureSpeed">0.000000000000</float>
+<NumberSequence name="Transparency">0 0.95 0 1 0.95 0 </NumberSequence>
+<float name="Width0">7.000000000000</float>
+<float name="Width1">10.000000000000</float>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX87">
+<Properties>
+<string name="Name">Attachment1</string>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX88">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000000000</X>
+<Y>-7.500000000000</Y>
+<Z>0.000000000000</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>1.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Attachment2</string>
+</Properties>
+</Item>
+<Item class="PointLight" referent="RBX89">
+<Properties>
+<float name="Brightness">0.500000000000</float>
+<float name="Range">25.000000000000</float>
+</Properties>
+</Item>
+</Item>
+<Item class="Part" referent="RBX90">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-512.252014160156</X>
+<Y>7.398929595947</Y>
+<Z>-2.892875671387</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.254901975393</R>
+<G>0.262745112181</G>
+<B>0.294117659330</B>
+</Color3>
+<token name="Material">272</token>
+<Vector3 name="Size">
+<X>4.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>4.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX91">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-512.252014160156</X>
+<Y>40.648929595947</Y>
+<Z>-2.892875671387</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<token name="Material">288</token>
+<Vector3 name="Size">
+<X>2.000000000000</X>
+<Y>0.500000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+<Item class="Beam" referent="RBX92">
+<Properties>
+<Ref name="Attachment0">RBX93</Ref>
+<Ref name="Attachment1">RBX94</Ref>
+<bool name="FaceCamera">true</bool>
+<float name="LightEmission">1.000000000000</float>
+<float name="LightInfluence">1.000000000000</float>
+<Content name="Texture"><url>rbxassetid://83383970487441</url></Content>
+<float name="TextureSpeed">0.000000000000</float>
+<NumberSequence name="Transparency">0 0.95 0 1 0.95 0 </NumberSequence>
+<float name="Width0">7.000000000000</float>
+<float name="Width1">10.000000000000</float>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX93">
+<Properties>
+<string name="Name">Attachment1</string>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX94">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000000000</X>
+<Y>-7.500000000000</Y>
+<Z>0.000000000000</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>1.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Attachment2</string>
+</Properties>
+</Item>
+<Item class="PointLight" referent="RBX95">
+<Properties>
+<float name="Brightness">0.500000000000</float>
+<float name="Range">25.000000000000</float>
+</Properties>
+</Item>
+</Item>
+<Item class="Part" referent="RBX96">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-512.252014160156</X>
+<Y>41.398914337158</Y>
+<Z>-2.892875671387</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.254901975393</R>
+<G>0.262745112181</G>
+<B>0.294117659330</B>
+</Color3>
+<token name="Material">272</token>
+<Vector3 name="Size">
+<X>4.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>4.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+</Item>
+<Item class="Part" referent="RBX97">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-513.251525878906</X>
+<Y>6.898929595947</Y>
+<Z>-24.892875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>6.000000000000</X>
+<Y>10.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX98">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-507.251525878906</X>
+<Y>2.898929595947</Y>
+<Z>-24.892875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>6.000000000000</X>
+<Y>10.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX99">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>8.898929595947</Y>
+<Z>31.107124328613</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>53.000000000000</X>
+<Y>3.999996185303</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Model" referent="RBX100">
+<Properties>
+<string name="Name">Side 3</string>
+</Properties>
+<Item class="Part" referent="RBX101">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>17.398929595947</Y>
+<Z>27.607185363770</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX102">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.751037597656</X>
+<Y>17.398929595947</Y>
+<Z>25.607185363770</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX103">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>40.898929595947</Y>
+<Z>6.607124328613</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX104">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>12.398929595947</Y>
+<Z>6.607124328613</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX105">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.751037597656</X>
+<Y>29.398929595947</Y>
+<Z>6.607185363770</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX106">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>10.898929595947</Y>
+<Z>6.607124328613</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX107">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>34.398929595947</Y>
+<Z>-12.392875671387</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX108">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.751037597656</X>
+<Y>39.398914337158</Y>
+<Z>6.607185363770</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX109">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>5.398929595947</Y>
+<Z>6.607124328613</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX110">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.751037597656</X>
+<Y>12.398929595947</Y>
+<Z>6.607185363770</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX111">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>39.398914337158</Y>
+<Z>6.607124328613</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX112">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.751037597656</X>
+<Y>34.398914337158</Y>
+<Z>27.607185363770</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX113">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.751525878906</X>
+<Y>17.398929595947</Y>
+<Z>-14.392875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX114">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>34.398929595947</Y>
+<Z>6.607124328613</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.105882354081</R>
+<G>0.164705887437</G>
+<B>0.207843139768</B>
+</Color3>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>37.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+<float name="Transparency">0.600000023842</float>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX115">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>17.398929595947</Y>
+<Z>25.607185363770</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX116">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.751037597656</X>
+<Y>17.398929595947</Y>
+<Z>6.607185363770</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.105882354081</R>
+<G>0.164705887437</G>
+<B>0.207843139768</B>
+</Color3>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>37.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+<float name="Transparency">0.600000023842</float>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX117">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>0.398929595947</Y>
+<Z>25.607185363770</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX118">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>6.898929595947</Y>
+<Z>6.607124328613</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX119">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.751037597656</X>
+<Y>40.898929595947</Y>
+<Z>6.607185363770</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX120">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>27.898929595947</Y>
+<Z>6.607124328613</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX121">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.751037597656</X>
+<Y>34.398929595947</Y>
+<Z>6.607185363770</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.105882354081</R>
+<G>0.164705887437</G>
+<B>0.207843139768</B>
+</Color3>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>37.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+<float name="Transparency">0.600000023842</float>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX122">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.751037597656</X>
+<Y>27.898929595947</Y>
+<Z>6.607185363770</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX123">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.751037597656</X>
+<Y>10.898929595947</Y>
+<Z>6.607185363770</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX124">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.751525878906</X>
+<Y>34.398929595947</Y>
+<Z>-14.392875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX125">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.751037597656</X>
+<Y>34.398914337158</Y>
+<Z>25.607185363770</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX126">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.751037597656</X>
+<Y>23.898929595947</Y>
+<Z>6.607185363770</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX127">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>34.398929595947</Y>
+<Z>25.607185363770</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX128">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>0.398929595947</Y>
+<Z>27.607185363770</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX129">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>34.398929595947</Y>
+<Z>-14.392875671387</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX130">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>0.398929595947</Y>
+<Z>6.607124328613</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.105882354081</R>
+<G>0.164705887437</G>
+<B>0.207843139768</B>
+</Color3>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>37.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+<float name="Transparency">0.600000023842</float>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX131">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>0.398929595947</Y>
+<Z>-12.392875671387</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX132">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>34.398929595947</Y>
+<Z>27.607185363770</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX133">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>17.398929595947</Y>
+<Z>-14.392875671387</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX134">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>29.398929595947</Y>
+<Z>6.607124328613</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX135">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>-6.101070404053</Y>
+<Z>6.607124328613</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX136">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-527.251525878906</X>
+<Y>-8.601070404053</Y>
+<Z>6.607124328613</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>2.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>3.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX137">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.751525878906</X>
+<Y>34.398929595947</Y>
+<Z>-12.392875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX138">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.751525878906</X>
+<Y>17.398929595947</Y>
+<Z>-12.392875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX139">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>17.398929595947</Y>
+<Z>-12.392875671387</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX140">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>17.398929595947</Y>
+<Z>6.607124328613</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.105882354081</R>
+<G>0.164705887437</G>
+<B>0.207843139768</B>
+</Color3>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>37.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+<float name="Transparency">0.600000023842</float>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX141">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>23.898929595947</Y>
+<Z>6.607124328613</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX142">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.751037597656</X>
+<Y>17.398929595947</Y>
+<Z>27.607185363770</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX143">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>-4.601070404053</Y>
+<Z>6.607124328613</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX144">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>22.398914337158</Y>
+<Z>6.607124328613</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX145">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-480.751037597656</X>
+<Y>22.398914337158</Y>
+<Z>6.607185363770</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX146">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-526.751525878906</X>
+<Y>0.398929595947</Y>
+<Z>-14.392875671387</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+</Item>
+<Item class="Part" referent="RBX147">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-505.751525878906</X>
+<Y>25.898899078369</Y>
+<Z>31.107124328613</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>49.000000000000</X>
+<Y>3.999996185303</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Model" referent="RBX148">
+<Properties>
+</Properties>
+<Item class="Part" referent="RBX149">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-492.251525878906</X>
+<Y>24.398929595947</Y>
+<Z>16.107063293457</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.254901975393</R>
+<G>0.262745112181</G>
+<B>0.294117659330</B>
+</Color3>
+<token name="Material">272</token>
+<Vector3 name="Size">
+<X>4.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>4.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX150">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-492.251525878906</X>
+<Y>6.648929595947</Y>
+<Z>16.107063293457</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<token name="Material">288</token>
+<Vector3 name="Size">
+<X>2.000000000000</X>
+<Y>0.500000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+<Item class="Attachment" referent="RBX151">
+<Properties>
+<string name="Name">Attachment1</string>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX152">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000000000</X>
+<Y>-7.500000000000</Y>
+<Z>0.000000000000</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>1.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Attachment2</string>
+</Properties>
+</Item>
+<Item class="PointLight" referent="RBX153">
+<Properties>
+<float name="Brightness">0.500000000000</float>
+<float name="Range">25.000000000000</float>
+</Properties>
+</Item>
+<Item class="Beam" referent="RBX154">
+<Properties>
+<Ref name="Attachment0">RBX151</Ref>
+<Ref name="Attachment1">RBX152</Ref>
+<bool name="FaceCamera">true</bool>
+<float name="LightEmission">1.000000000000</float>
+<float name="LightInfluence">1.000000000000</float>
+<Content name="Texture"><url>rbxassetid://83383970487441</url></Content>
+<float name="TextureSpeed">0.000000000000</float>
+<NumberSequence name="Transparency">0 0.95 0 1 0.95 0 </NumberSequence>
+<float name="Width0">7.000000000000</float>
+<float name="Width1">10.000000000000</float>
+</Properties>
+</Item>
+</Item>
+<Item class="Part" referent="RBX155">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-492.251525878906</X>
+<Y>7.398929595947</Y>
+<Z>16.107063293457</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.254901975393</R>
+<G>0.262745112181</G>
+<B>0.294117659330</B>
+</Color3>
+<token name="Material">272</token>
+<Vector3 name="Size">
+<X>4.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>4.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX156">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-492.251525878906</X>
+<Y>40.648929595947</Y>
+<Z>16.107063293457</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<token name="Material">288</token>
+<Vector3 name="Size">
+<X>2.000000000000</X>
+<Y>0.500000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+<Item class="Attachment" referent="RBX157">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000000000</X>
+<Y>-7.500000000000</Y>
+<Z>0.000000000000</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>1.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Attachment2</string>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX158">
+<Properties>
+<string name="Name">Attachment1</string>
+</Properties>
+</Item>
+<Item class="PointLight" referent="RBX159">
+<Properties>
+<float name="Brightness">0.500000000000</float>
+<float name="Range">25.000000000000</float>
+</Properties>
+</Item>
+<Item class="Beam" referent="RBX160">
+<Properties>
+<Ref name="Attachment0">RBX158</Ref>
+<Ref name="Attachment1">RBX157</Ref>
+<bool name="FaceCamera">true</bool>
+<float name="LightEmission">1.000000000000</float>
+<float name="LightInfluence">1.000000000000</float>
+<Content name="Texture"><url>rbxassetid://83383970487441</url></Content>
+<float name="TextureSpeed">0.000000000000</float>
+<NumberSequence name="Transparency">0 0.95 0 1 0.95 0 </NumberSequence>
+<float name="Width0">7.000000000000</float>
+<float name="Width1">10.000000000000</float>
+</Properties>
+</Item>
+</Item>
+<Item class="Part" referent="RBX161">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-492.251525878906</X>
+<Y>23.648929595947</Y>
+<Z>16.107063293457</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<token name="Material">288</token>
+<Vector3 name="Size">
+<X>2.000000000000</X>
+<Y>0.500000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+<Item class="Attachment" referent="RBX162">
+<Properties>
+<string name="Name">Attachment1</string>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX163">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000000000</X>
+<Y>-7.500000000000</Y>
+<Z>0.000000000000</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>1.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Attachment2</string>
+</Properties>
+</Item>
+<Item class="PointLight" referent="RBX164">
+<Properties>
+<float name="Brightness">0.500000000000</float>
+<float name="Range">25.000000000000</float>
+</Properties>
+</Item>
+<Item class="Beam" referent="RBX165">
+<Properties>
+<Ref name="Attachment0">RBX162</Ref>
+<Ref name="Attachment1">RBX163</Ref>
+<bool name="FaceCamera">true</bool>
+<float name="LightEmission">1.000000000000</float>
+<float name="LightInfluence">1.000000000000</float>
+<Content name="Texture"><url>rbxassetid://83383970487441</url></Content>
+<float name="TextureSpeed">0.000000000000</float>
+<NumberSequence name="Transparency">0 0.95 0 1 0.95 0 </NumberSequence>
+<float name="Width0">7.000000000000</float>
+<float name="Width1">10.000000000000</float>
+</Properties>
+</Item>
+</Item>
+<Item class="Part" referent="RBX166">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-492.251525878906</X>
+<Y>41.398914337158</Y>
+<Z>16.107063293457</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.254901975393</R>
+<G>0.262745112181</G>
+<B>0.294117659330</B>
+</Color3>
+<token name="Material">272</token>
+<Vector3 name="Size">
+<X>4.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>4.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+</Item>
+<Item class="Part" referent="RBX167">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-504.251525878906</X>
+<Y>0.898929595947</Y>
+<Z>-24.892875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>6.000000000000</X>
+<Y>10.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Model" referent="RBX168">
+<Properties>
+</Properties>
+<Item class="Part" referent="RBX169">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-492.251525878906</X>
+<Y>24.398929595947</Y>
+<Z>-2.892875671387</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.254901975393</R>
+<G>0.262745112181</G>
+<B>0.294117659330</B>
+</Color3>
+<token name="Material">272</token>
+<Vector3 name="Size">
+<X>4.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>4.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX170">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-492.251525878906</X>
+<Y>7.398929595947</Y>
+<Z>-2.892875671387</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.254901975393</R>
+<G>0.262745112181</G>
+<B>0.294117659330</B>
+</Color3>
+<token name="Material">272</token>
+<Vector3 name="Size">
+<X>4.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>4.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX171">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-492.251525878906</X>
+<Y>23.648929595947</Y>
+<Z>-2.892875671387</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<token name="Material">288</token>
+<Vector3 name="Size">
+<X>2.000000000000</X>
+<Y>0.500000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+<Item class="Attachment" referent="RBX172">
+<Properties>
+<string name="Name">Attachment1</string>
+</Properties>
+</Item>
+<Item class="Beam" referent="RBX173">
+<Properties>
+<Ref name="Attachment0">RBX172</Ref>
+<Ref name="Attachment1">RBX174</Ref>
+<bool name="FaceCamera">true</bool>
+<float name="LightEmission">1.000000000000</float>
+<float name="LightInfluence">1.000000000000</float>
+<Content name="Texture"><url>rbxassetid://83383970487441</url></Content>
+<float name="TextureSpeed">0.000000000000</float>
+<NumberSequence name="Transparency">0 0.95 0 1 0.95 0 </NumberSequence>
+<float name="Width0">7.000000000000</float>
+<float name="Width1">10.000000000000</float>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX174">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000000000</X>
+<Y>-7.500000000000</Y>
+<Z>0.000000000000</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>1.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Attachment2</string>
+</Properties>
+</Item>
+<Item class="PointLight" referent="RBX175">
+<Properties>
+<float name="Brightness">0.500000000000</float>
+<float name="Range">25.000000000000</float>
+</Properties>
+</Item>
+</Item>
+<Item class="Part" referent="RBX176">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-492.251525878906</X>
+<Y>6.648929595947</Y>
+<Z>-2.892875671387</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<token name="Material">288</token>
+<Vector3 name="Size">
+<X>2.000000000000</X>
+<Y>0.500000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+<Item class="Beam" referent="RBX177">
+<Properties>
+<Ref name="Attachment0">RBX178</Ref>
+<Ref name="Attachment1">RBX179</Ref>
+<bool name="FaceCamera">true</bool>
+<float name="LightEmission">1.000000000000</float>
+<float name="LightInfluence">1.000000000000</float>
+<Content name="Texture"><url>rbxassetid://83383970487441</url></Content>
+<float name="TextureSpeed">0.000000000000</float>
+<NumberSequence name="Transparency">0 0.95 0 1 0.95 0 </NumberSequence>
+<float name="Width0">7.000000000000</float>
+<float name="Width1">10.000000000000</float>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX178">
+<Properties>
+<string name="Name">Attachment1</string>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX179">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000000000</X>
+<Y>-7.500000000000</Y>
+<Z>0.000000000000</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>1.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Attachment2</string>
+</Properties>
+</Item>
+<Item class="PointLight" referent="RBX180">
+<Properties>
+<float name="Brightness">0.500000000000</float>
+<float name="Range">25.000000000000</float>
+</Properties>
+</Item>
+</Item>
+<Item class="Part" referent="RBX181">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-492.251525878906</X>
+<Y>41.398914337158</Y>
+<Z>-2.892875671387</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.254901975393</R>
+<G>0.262745112181</G>
+<B>0.294117659330</B>
+</Color3>
+<token name="Material">272</token>
+<Vector3 name="Size">
+<X>4.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>4.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX182">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-492.251525878906</X>
+<Y>40.648929595947</Y>
+<Z>-2.892875671387</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<token name="Material">288</token>
+<Vector3 name="Size">
+<X>2.000000000000</X>
+<Y>0.500000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+<Item class="Attachment" referent="RBX183">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000000000</X>
+<Y>-7.500000000000</Y>
+<Z>0.000000000000</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>1.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Attachment2</string>
+</Properties>
+</Item>
+<Item class="Beam" referent="RBX184">
+<Properties>
+<Ref name="Attachment0">RBX185</Ref>
+<Ref name="Attachment1">RBX183</Ref>
+<bool name="FaceCamera">true</bool>
+<float name="LightEmission">1.000000000000</float>
+<float name="LightInfluence">1.000000000000</float>
+<Content name="Texture"><url>rbxassetid://83383970487441</url></Content>
+<float name="TextureSpeed">0.000000000000</float>
+<NumberSequence name="Transparency">0 0.95 0 1 0.95 0 </NumberSequence>
+<float name="Width0">7.000000000000</float>
+<float name="Width1">10.000000000000</float>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX185">
+<Properties>
+<string name="Name">Attachment1</string>
+</Properties>
+</Item>
+<Item class="PointLight" referent="RBX186">
+<Properties>
+<float name="Brightness">0.500000000000</float>
+<float name="Range">25.000000000000</float>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="Part" referent="RBX187">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-489.251525878906</X>
+<Y>-9.101070404053</Y>
+<Z>-24.892875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>6.000000000000</X>
+<Y>10.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Model" referent="RBX188">
+<Properties>
+</Properties>
+<Item class="MeshPart" referent="RBX189">
+<Properties>
+<bool name="Anchored">true</bool>
+<CoordinateFrame name="CFrame">
+<X>-503.751464843750</X>
+<Y>46.730274200439</Y>
+<Z>6.607612609863</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.470588237047</R>
+<G>0.470588237047</G>
+<B>0.545098066330</B>
+</Color3>
+<Vector3 name="InitialSize">
+<X>3.402134895325</X>
+<Y>0.803966879845</Y>
+<Z>3.402134895325</Z>
+</Vector3>
+<token name="Material">272</token>
+<Content name="MeshId"><url>rbxassetid://137413397423635</url></Content>
+<string name="Name">Cube.0123</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<CoordinateFrame name="PivotOffset">
+<X>0.000000000000</X>
+<Y>-1.977092146873</Y>
+<Z>-0.000000837869</Z>
+<R00>-0.707060337067</R00>
+<R01>-0.707153201103</R01>
+<R02>0.000013381243</R02>
+<R10>0.000013381243</R10>
+<R11>-0.000032305717</R11>
+<R12>-1.000000000000</R12>
+<R20>0.707153201103</R20>
+<R21>-0.707060337067</R21>
+<R22>0.000032305717</R22>
+</CoordinateFrame>
+<Vector3 name="Size">
+<X>23.912099838257</X>
+<Y>5.650727272034</Y>
+<Z>23.912099838257</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="MeshPart" referent="RBX190">
+<Properties>
+<bool name="Anchored">true</bool>
+<CoordinateFrame name="CFrame">
+<X>-503.751464843750</X>
+<Y>45.432209014893</Y>
+<Z>6.607612609863</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.639215707779</R>
+<G>0.647058844566</G>
+<B>0.741176486015</B>
+</Color3>
+<Vector3 name="InitialSize">
+<X>3.861169815063</X>
+<Y>0.318893492222</Y>
+<Z>3.861170053482</Z>
+</Vector3>
+<token name="Material">272</token>
+<Content name="MeshId"><url>rbxassetid://82175659204499</url></Content>
+<string name="Name">Cube.0124</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<CoordinateFrame name="PivotOffset">
+<X>0.000000000000</X>
+<Y>-0.679046869278</Y>
+<Z>-0.000000837869</Z>
+<R00>-0.707060337067</R00>
+<R01>-0.707153201103</R01>
+<R02>0.000013381243</R02>
+<R10>0.000013381243</R10>
+<R11>-0.000032305717</R11>
+<R12>-1.000000000000</R12>
+<R20>0.707153201103</R20>
+<R21>-0.707060337067</R21>
+<R22>0.000032305717</R22>
+</CoordinateFrame>
+<Vector3 name="Size">
+<X>27.138454437256</X>
+<Y>2.241361379623</Y>
+<Z>27.138454437256</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="MeshPart" referent="RBX191">
+<Properties>
+<bool name="Anchored">true</bool>
+<CoordinateFrame name="CFrame">
+<X>-503.718750000000</X>
+<Y>47.399387359619</Y>
+<Z>6.662544250488</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.254901975393</R>
+<G>0.286274522543</G>
+<B>0.333333343267</B>
+</Color3>
+<Vector3 name="InitialSize">
+<X>1.398709774017</X>
+<Y>1.167774915695</Y>
+<Z>1.398709416389</Z>
+</Vector3>
+<token name="Material">272</token>
+<Content name="MeshId"><url>rbxassetid://99590994790922</url></Content>
+<string name="Name">Cube.0121</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<CoordinateFrame name="PivotOffset">
+<X>-0.032033421099</X>
+<Y>-2.646229267120</Y>
+<Z>-0.055027071387</Z>
+<R00>-0.707060337067</R00>
+<R01>-0.707153201103</R01>
+<R02>0.000013381243</R02>
+<R10>0.000013381243</R10>
+<R11>-0.000032305717</R11>
+<R12>-1.000000000000</R12>
+<R20>0.707153201103</R20>
+<R21>-0.707060337067</R21>
+<R22>0.000032305717</R22>
+</CoordinateFrame>
+<Vector3 name="Size">
+<X>9.830912590027</X>
+<Y>8.207773208618</Y>
+<Z>9.830909729004</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="MeshPart" referent="RBX192">
+<Properties>
+<bool name="Anchored">true</bool>
+<CoordinateFrame name="CFrame">
+<X>-503.751464843750</X>
+<Y>45.489017486572</Y>
+<Z>6.607612609863</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.376470595598</R>
+<G>0.403921574354</G>
+<B>0.458823531866</B>
+</Color3>
+<Vector3 name="InitialSize">
+<X>2.812790870667</X>
+<Y>0.502983152866</Y>
+<Z>2.812790870667</Z>
+</Vector3>
+<token name="Material">272</token>
+<Content name="MeshId"><url>rbxassetid://90095898858259</url></Content>
+<string name="Name">Cube.0122</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<CoordinateFrame name="PivotOffset">
+<X>0.000000000000</X>
+<Y>-0.735862731934</Y>
+<Z>-0.000000418935</Z>
+<R00>-0.707060337067</R00>
+<R01>-0.707153201103</R01>
+<R02>0.000013381243</R02>
+<R10>0.000013381243</R10>
+<R11>-0.000032305717</R11>
+<R12>-1.000000000000</R12>
+<R20>0.707153201103</R20>
+<R21>-0.707060337067</R21>
+<R22>0.000032305717</R22>
+</CoordinateFrame>
+<Vector3 name="Size">
+<X>19.769863128662</X>
+<Y>3.535245895386</Y>
+<Z>19.769863128662</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Part" referent="RBX193">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-528.251525878906</X>
+<Y>25.898899078369</Y>
+<Z>6.607124328613</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>4.000000000000</X>
+<Y>44.999996185303</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Model" referent="RBX194">
+<Properties>
+</Properties>
+<Item class="Part" referent="RBX195">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-512.251525878906</X>
+<Y>41.398914337158</Y>
+<Z>16.107063293457</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.254901975393</R>
+<G>0.262745112181</G>
+<B>0.294117659330</B>
+</Color3>
+<token name="Material">272</token>
+<Vector3 name="Size">
+<X>4.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>4.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX196">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-512.251525878906</X>
+<Y>7.398929595947</Y>
+<Z>16.107063293457</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.254901975393</R>
+<G>0.262745112181</G>
+<B>0.294117659330</B>
+</Color3>
+<token name="Material">272</token>
+<Vector3 name="Size">
+<X>4.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>4.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX197">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-512.251525878906</X>
+<Y>6.648929595947</Y>
+<Z>16.107063293457</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<token name="Material">288</token>
+<Vector3 name="Size">
+<X>2.000000000000</X>
+<Y>0.500000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+<Item class="Beam" referent="RBX198">
+<Properties>
+<Ref name="Attachment0">RBX199</Ref>
+<Ref name="Attachment1">RBX200</Ref>
+<bool name="FaceCamera">true</bool>
+<float name="LightEmission">1.000000000000</float>
+<float name="LightInfluence">1.000000000000</float>
+<Content name="Texture"><url>rbxassetid://83383970487441</url></Content>
+<float name="TextureSpeed">0.000000000000</float>
+<NumberSequence name="Transparency">0 0.95 0 1 0.95 0 </NumberSequence>
+<float name="Width0">7.000000000000</float>
+<float name="Width1">10.000000000000</float>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX199">
+<Properties>
+<string name="Name">Attachment1</string>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX200">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000000000</X>
+<Y>-7.500000000000</Y>
+<Z>0.000000000000</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>1.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Attachment2</string>
+</Properties>
+</Item>
+<Item class="PointLight" referent="RBX201">
+<Properties>
+<float name="Brightness">0.500000000000</float>
+<float name="Range">25.000000000000</float>
+</Properties>
+</Item>
+</Item>
+<Item class="Part" referent="RBX202">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-512.251525878906</X>
+<Y>40.648929595947</Y>
+<Z>16.107063293457</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<token name="Material">288</token>
+<Vector3 name="Size">
+<X>2.000000000000</X>
+<Y>0.500000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+<Item class="Attachment" referent="RBX203">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000000000</X>
+<Y>-7.500000000000</Y>
+<Z>0.000000000000</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>1.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Attachment2</string>
+</Properties>
+</Item>
+<Item class="Beam" referent="RBX204">
+<Properties>
+<Ref name="Attachment0">RBX205</Ref>
+<Ref name="Attachment1">RBX203</Ref>
+<bool name="FaceCamera">true</bool>
+<float name="LightEmission">1.000000000000</float>
+<float name="LightInfluence">1.000000000000</float>
+<Content name="Texture"><url>rbxassetid://83383970487441</url></Content>
+<float name="TextureSpeed">0.000000000000</float>
+<NumberSequence name="Transparency">0 0.95 0 1 0.95 0 </NumberSequence>
+<float name="Width0">7.000000000000</float>
+<float name="Width1">10.000000000000</float>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX205">
+<Properties>
+<string name="Name">Attachment1</string>
+</Properties>
+</Item>
+<Item class="PointLight" referent="RBX206">
+<Properties>
+<float name="Brightness">0.500000000000</float>
+<float name="Range">25.000000000000</float>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="Model" referent="RBX207">
+<Properties>
+<string name="Name">Side 1</string>
+</Properties>
+<Item class="Part" referent="RBX208">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-479.752014160156</X>
+<Y>34.398929595947</Y>
+<Z>-17.392875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.501960813999</R>
+<G>0.513725519180</G>
+<B>0.580392181873</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>3.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>15.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX209">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>5.398929595947</Y>
+<Z>-16.392875671387</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX210">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-527.751525878906</X>
+<Y>17.398929595947</Y>
+<Z>-17.392875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.501960813999</R>
+<G>0.513725519180</G>
+<B>0.580392181873</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>3.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>15.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX211">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>6.898929595947</Y>
+<Z>-16.392875671387</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX212">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>0.398929595947</Y>
+<Z>-16.392875671387</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<bool name="CastShadow">false</bool>
+<Color3 name="Color">
+<R>0.105882354081</R>
+<G>0.164705887437</G>
+<B>0.207843139768</B>
+</Color3>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>37.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+<float name="Transparency">0.600000023842</float>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX213">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-522.751525878906</X>
+<Y>0.398929595947</Y>
+<Z>-16.392875671387</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX214">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-524.751525878906</X>
+<Y>0.398929595947</Y>
+<Z>-16.392875671387</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX215">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-495.751525878906</X>
+<Y>22.398914337158</Y>
+<Z>-16.392875671387</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>23.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX216">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-479.752014160156</X>
+<Y>17.398929595947</Y>
+<Z>-17.392875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.501960813999</R>
+<G>0.513725519180</G>
+<B>0.580392181873</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>3.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>15.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX217">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-484.752014160156</X>
+<Y>17.398929595947</Y>
+<Z>-16.392875671387</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX218">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-495.751525878906</X>
+<Y>17.398929595947</Y>
+<Z>-16.392875671387</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<bool name="CastShadow">false</bool>
+<Color3 name="Color">
+<R>0.105882354081</R>
+<G>0.164705887437</G>
+<B>0.207843139768</B>
+</Color3>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>21.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+<float name="Transparency">0.600000023842</float>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX219">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-484.752014160156</X>
+<Y>0.398929595947</Y>
+<Z>-16.392875671387</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX220">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-508.752014160156</X>
+<Y>17.398929595947</Y>
+<Z>-16.392875671387</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX221">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>-4.601070404053</Y>
+<Z>-16.392875671387</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>39.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX222">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-495.751525878906</X>
+<Y>12.398929595947</Y>
+<Z>-16.392875671387</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>23.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX223">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-479.752014160156</X>
+<Y>-1.101070404053</Y>
+<Z>-17.392875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.501960813999</R>
+<G>0.513725519180</G>
+<B>0.580392181873</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>3.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>18.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX224">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-527.751525878906</X>
+<Y>34.398929595947</Y>
+<Z>-17.392875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.501960813999</R>
+<G>0.513725519180</G>
+<B>0.580392181873</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>3.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>15.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX225">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-495.751525878906</X>
+<Y>23.898929595947</Y>
+<Z>-16.392875671387</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>29.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX226">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-482.752014160156</X>
+<Y>0.398929595947</Y>
+<Z>-16.392875671387</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX227">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-482.752014160156</X>
+<Y>17.398929595947</Y>
+<Z>-16.392875671387</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>11.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX228">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>-6.101070404053</Y>
+<Z>-16.392875671387</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX229">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-511.751525878906</X>
+<Y>17.398929595947</Y>
+<Z>-17.392875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.501960813999</R>
+<G>0.513725519180</G>
+<B>0.580392181873</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>3.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>15.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX230">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-506.751525878906</X>
+<Y>17.398929595947</Y>
+<Z>-16.392875671387</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.960784316063</R>
+<G>0.964705884457</G>
+<B>0.996078431606</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>9.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX231">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-495.751525878906</X>
+<Y>10.898929595947</Y>
+<Z>-16.392875671387</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.443137258291</R>
+<G>0.474509805441</G>
+<B>0.541176497936</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>29.000000000000</Y>
+<Z>2.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX232">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-527.751525878906</X>
+<Y>-1.101070404053</Y>
+<Z>-17.392875671387</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>-0.000000000000</R22>
+</CoordinateFrame>
+<Color3 name="Color">
+<R>0.501960813999</R>
+<G>0.513725519180</G>
+<B>0.580392181873</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>3.000000000000</X>
+<Y>3.000000000000</Y>
+<Z>18.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+<Item class="Part" referent="RBX233">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-503.751525878906</X>
+<Y>-8.601070404053</Y>
+<Z>-16.892875671387</Z>
+<R00>0.000000000000</R00>
+<R01>-1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>-1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<bool name="CastShadow">false</bool>
+<Color3 name="Color">
+<R>0.709803938866</R>
+<G>0.682352960110</G>
+<B>0.701960802078</B>
+</Color3>
+<token name="Material">272</token>
+<string name="Name">structure base home</string>
+<Vector3 name="Size">
+<X>2.000000000000</X>
+<Y>45.000000000000</Y>
+<Z>3.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+</Properties>
+</Item>
+</Item>
+</Item>
+</Item>
+<SharedStrings>
+<SharedString md5="RjhBNUU3RDhGNTY0OTg2Rg==">Q1NHUEhTAAAAAEJMT0NL</SharedString>
+</SharedStrings>
+</roblox>
